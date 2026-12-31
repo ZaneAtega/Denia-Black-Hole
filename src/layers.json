@@ -42,7 +42,7 @@
   },
   {
    "name": "base",
-   "mesh": null,
+   "mesh": "Assets/Effect/Mesh/Common/Mod_Plane_12004.fbx",
    "color": [
     1.5722918326160937,
     6.7587882624094195,
@@ -82,7 +82,7 @@
   },
   {
    "name": "bg",
-   "mesh": null,
+   "mesh": "Assets/Effect/Mesh/Common/Mod_Plane_12004.fbx",
    "color": [
     10.0,
     10.0,
@@ -284,7 +284,7 @@
   },
   {
    "name": "base",
-   "mesh": null,
+   "mesh": "Assets/Effect/Mesh/Common/Mod_Plane_12004.fbx",
    "color": [
     3.6910165977164495,
     2.0584170380691895,
@@ -324,7 +324,7 @@
   },
   {
    "name": "bg",
-   "mesh": null,
+   "mesh": "Assets/Effect/Mesh/Common/Mod_Plane_12004.fbx",
    "color": [
     25.0,
     0.0,

@@ -5,7 +5,7 @@ O='/mnt/user-data/outputs/blackhole/src/'
 class Ext(dict):  # engine inputs: offset 0 = 0, every other engine/owner value = 1
     def get(s,k,d=None): return 0.0 if k==0 else 1.0
 def path(n): return (glob.glob('Assets/**/'+n+('.fbx' if n.startswith('Mod_') else '.png'),root_dir='assets',recursive=True)+[None])[0]
-L=[('base','NE_Fx_Base','360003_Liudong1',None,''),('bg','NE_Fx_BG','360003_Liudong2',None,''),
+L=[('base','NE_Fx_Base','360003_Liudong1','Mod_Plane_12004',''),('bg','NE_Fx_BG','360003_Liudong2','Mod_Plane_12004',''),
 ('halo','NS_heidong02','360002_Liudong2','Mod_Shouanren_R1a03_ConeTw',''),('disk','NS_heidong_','360002_Liudong1','Mod_Daniya_HeiDong_360002',''),('ring','NS_heidong_','360002_Liudong','Mod_Daniya_HeiDong_360001','001')]
 cfg={}
 for ver in('SH','SH02'):

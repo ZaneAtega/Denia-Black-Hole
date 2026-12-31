@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {FBXLoader} from 'three/addons/loaders/FBXLoader.js';
 import {display,VERT} from './display.js';
+import {createSparkles} from './sparkles.js';
 
 const renderer=new THREE.WebGLRenderer(); document.body.appendChild(renderer.domElement);
 const scene=new THREE.Scene(), camera=new THREE.PerspectiveCamera(40,1,0.1,200);
@@ -17,7 +18,7 @@ const tex=(file,linear)=>cache[file+linear]??=new THREE.TextureLoader().loadAsyn
 
 const config=await (await fetch('src/layers.json')).json();
 const vert=await text('src/shaders/layer.vert.glsl');
-const ORDER={protal:0,base:0,bg:1,halo:2,disk:3,ring:4}, meshes=[];
+const ORDER={protal:0,base:0,bg:1,halo:2,disk:3,ring:4}, meshes=[], sparkleLook={};
 for(const [version,layers] of Object.entries(config)){
   for(const l of layers){
     if(l.name==='protal'&&version!=='SH') continue; // one shared background
@@ -25,7 +26,7 @@ for(const [version,layers] of Object.entries(config)){
     if(l.mesh){ const fbx=await new FBXLoader().loadAsync(l.mesh); fbx.traverse(o=>{if(o.isMesh)geo=o.geometry}); }
     geo.setAttribute('aUv1',geo.attributes.uv1||geo.attributes.uv2||geo.attributes.uv);
     const t=l.textures;
-    const uniforms={uTime:{value:0},uRes:{value:res},uFull:{value:l.mesh?0:1},
+    const uniforms={uTime:{value:0},uRes:{value:res},uParticle:{value:0},uFull:{value:['protal','base','bg'].includes(l.name)?1:0},
       uColor:{value:new THREE.Vector4(...l.color)},uDyn0:{value:new THREE.Vector4(...l.dyn0)},uDyn1:{value:new THREE.Vector4(...l.dyn1)},
       uQuat:{value:new THREE.Vector4(...l.quat)},uScale:{value:new THREE.Vector3(...l.scale)}};
     for(const k of ['Base','Second','Mask','Dissolve','Noise']) uniforms['t'+k]={value:await tex(t[k],k==='Noise')};
@@ -33,6 +34,8 @@ for(const [version,layers] of Object.entries(config)){
       fragmentShader:await text(`src/shaders/${l.name}.frag.glsl`),
       transparent:true,depthTest:false,depthWrite:false,side:THREE.DoubleSide,
       blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.SrcAlphaFactor,blendSrcAlpha:THREE.ZeroFactor,blendDstAlpha:THREE.OneFactor}));
+    // the 360003_Liudong1 layer is the sparkle particle's material, not a background
+    if(l.name==='base'){ sparkleLook[version]={material:mesh.material,geometry:geo}; continue; }
     mesh.renderOrder=ORDER[l.name]; mesh.frustumCulled=false; mesh.userData={version,name:l.name};
     scene.add(mesh); meshes.push(mesh);
   }
@@ -41,8 +44,13 @@ for(const [version,layers] of Object.entries(config)){
 // SH is shown by default (closest to close-up.mp4). R swaps Liexi01's Protal background for the SH/SH02 planes.
 let shown='SH', background='protal';
 function show(){ for(const m of meshes){ const {version,name}=m.userData, v=shown==='both'||shown===version;
-  m.visible=name==='protal'?background==='protal':(name==='base'||name==='bg')?background==='planes'&&v:v; }}
+  m.visible=name==='protal'?background==='protal':name==='bg'?background==='planes'&&v:v; }}
 show();
+
+// Sparkles: one pool per buff, following the same 1/2/3 switches. P toggles them.
+const sparkleData=await (await fetch('src/sparkles.json')).json();
+const sparkles=Object.entries(sparkleLook).map(([version,l])=>[version,createSparkles(sparkleData,l.material,l.geometry,scene)]);
+let sparklesOn=true;
 
 // Display stage: the toolkit's bloom and tone curve (display.js)
 const hdr=new THREE.WebGLRenderTarget(1,1,{type:THREE.HalfFloatType,samples:4,depthBuffer:false});
@@ -63,7 +71,9 @@ function resize(){ renderer.setSize(innerWidth,innerHeight);
 addEventListener('resize',resize); resize();
 addEventListener('keydown',e=>{const k=e.key.toLowerCase();
   if('123'.includes(k)){shown={1:'SH',2:'SH02',3:'both'}[k];show();}
+  if(k==='p')sparklesOn=!sparklesOn;
   if(k==='r'){background=background==='protal'?'planes':'protal';show();}});
 const clock=new THREE.Clock();
 renderer.setAnimationLoop(()=>{const t=clock.getElapsedTime();
-  scene.traverse(o=>{if(o.isMesh)o.material.uniforms.uTime.value=t}); used=0; renderer.setRenderTarget(hdr); renderer.render(scene,camera); display(run,make,hdr,res.x,res.y);});
+  for(const o of meshes) o.material.uniforms.uTime.value=t; used=0; for(const [version,update] of sparkles) update(t,version,sparklesOn&&(shown==='both'||shown===version));
+  renderer.setRenderTarget(hdr); renderer.render(scene,camera); display(run,make,hdr,res.x,res.y);});
