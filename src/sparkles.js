@@ -10,7 +10,7 @@ export function createSparkles(data,material,geometry,scene){
     const m=material.clone();
     // clone() copies textures, so point the copies back at the loaded ones
     for(const k in material.uniforms) if(material.uniforms[k].value?.isTexture||k==='uRes') m.uniforms[k]=material.uniforms[k];
-    m.uniforms.uFull.value=0; m.uniforms.uParticle.value=1;
+    m.uniforms.uFull.value=0; m.uniforms.uParticle.value=1; m.uniforms.uOffset={value:new THREE.Vector3()};
     m.uniforms.uDyn0.value.set(0,0,1,1); m.uniforms.uDyn1.value.set(1,1,0,1); // toolkit values for unbound parameters
     const mesh=new THREE.Mesh(geometry,m); mesh.renderOrder=5; mesh.frustumCulled=false; scene.add(mesh); return mesh;
   });
@@ -25,7 +25,7 @@ export function createSparkles(data,material,geometry,scene){
       const [x,y,z,size,r,g,b,a]=p.frames[i].map((v,c)=>v+(p.frames[j][c]-v)*(f-i));
       const mesh=meshes[n%SLOTS], u=mesh.material.uniforms;
       mesh.visible=true; u.uTime.value=age; u.uColor.value.set(r,g,b,a);
-      mesh.position.set(-y,z,x).multiplyScalar(ORBIT_SCALE);   // Unreal -> three.js axes
+      u.uOffset.value.set(-y,z,x).multiplyScalar(ORBIT_SCALE);   // same axis mapping as the black hole meshes
       u.uScale.value.setScalar(Math.max(size,0)*100*DOT_SCALE); // plane is 1 m, i.e. 100 cm, half width
     }
   };
