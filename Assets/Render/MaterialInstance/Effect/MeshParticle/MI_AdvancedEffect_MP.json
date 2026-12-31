@@ -1,0 +1,136 @@
+[
+  {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_AdvancedEffect_MP",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Package": "Client/Content/Aki/Render/MaterialInstance/Effect/MeshParticle/MI_AdvancedEffect_MP",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_AdvancedEffect_MP'",
+        "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/MeshParticle/M_AdvancedEffect_MP.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Noise_Offset",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": -0.5,
+          "ExpressionGUID": "F33ED66A-4BDA56A7-DC4AFAAD-B460CE78"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise_Strength",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "C8B92E3B-4EE56530-66A5ABA1-821747D7"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "RefractionDepthBias",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Base_UV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "A34A8C1F-47F13ABE-A1D74085-7F7623AB"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_AlphaSwitch",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "6BA472E2-4A361784-10C579AA-C1CB3D4A"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Base",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+            "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+          },
+          "ExpressionGUID": "6B35B632-487B3B26-2EF2C2A2-234E64EF"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tile_20000'",
+            "ObjectPath": "Client/Content/Aki/Effect/Texture/Tile/T_Tile_20000.1"
+          },
+          "ExpressionGUID": "99FC1995-469A91F9-439E579E-3DC6E022"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bEnableAdaptiveTessellation": true,
+        "PipelineStateCreationHint": "MPSCH_AsyncNoWait",
+        "BlendMode": "BLEND_Translucent",
+        "ShadingModel": "MSM_Unlit",
+        "OpacityMaskClipValue": 0.3333,
+        "RenderQueue": 200,
+        "bUsedWithNiagaraMeshParticles": true,
+        "bUseFullPrecision": true
+      },
+      "StaticParameters": {
+        "StaticSwitchParameters": [
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseClampY",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "97867F2F-4D5836F1-9CE0ADB9-BD45BDFE"
+          }
+        ]
+      }
+    }
+  }
+]

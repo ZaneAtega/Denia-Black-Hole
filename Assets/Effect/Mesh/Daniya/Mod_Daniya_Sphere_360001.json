@@ -1,0 +1,484 @@
+[
+  {
+    "Type": "BodySetup",
+    "Name": "BodySetup_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BodySetup'",
+    "Outer": {
+      "ObjectName": "StaticMesh'Mod_Daniya_Sphere_360001'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Daniya/Mod_Daniya_Sphere_360001.2"
+    },
+    "Properties": {
+      "AggGeom": {
+        "ConvexElems": [
+          {
+            "VertexData": [
+              {
+                "X": 106.29444,
+                "Y": 43.955555,
+                "Z": -43.95554
+              },
+              {
+                "X": 106.29444,
+                "Y": -43.955555,
+                "Z": -43.955544
+              },
+              {
+                "X": 106.29444,
+                "Y": -43.955563,
+                "Z": 43.955536
+              },
+              {
+                "X": 106.29444,
+                "Y": 43.95556,
+                "Z": 43.95553
+              },
+              {
+                "X": -0.10004937,
+                "Y": -44.00517,
+                "Z": -106.24485
+              },
+              {
+                "X": -0.10004937,
+                "Y": 44.075428,
+                "Z": -106.17459
+              },
+              {
+                "X": -0.10004937,
+                "Y": 106.25,
+                "Z": -44.000015
+              },
+              {
+                "X": -0.10004937,
+                "Y": 106.25,
+                "Z": 44.000015
+              },
+              {
+                "X": -0.10004937,
+                "Y": 44.00002,
+                "Z": 106.25
+              },
+              {
+                "X": -0.10004937,
+                "Y": -43.999973,
+                "Z": 106.25
+              },
+              {
+                "X": -0.10004937,
+                "Y": -106.20974,
+                "Z": 44.040253
+              },
+              {
+                "X": -0.10004937,
+                "Y": -106.20973,
+                "Z": -44.040268
+              },
+              {
+                "X": 43.95554,
+                "Y": 106.29446,
+                "Z": -43.955563
+              },
+              {
+                "X": 43.955547,
+                "Y": 106.29446,
+                "Z": 43.955563
+              },
+              {
+                "X": 43.955555,
+                "Y": -106.29444,
+                "Z": -43.955566
+              },
+              {
+                "X": -0.11252568,
+                "Y": -106.29444,
+                "Z": -43.955578
+              },
+              {
+                "X": -0.1125262,
+                "Y": -106.294464,
+                "Z": 43.95552
+              },
+              {
+                "X": 43.95556,
+                "Y": -106.29444,
+                "Z": 43.95556
+              },
+              {
+                "X": 43.95553,
+                "Y": 43.955566,
+                "Z": 106.29446
+              },
+              {
+                "X": 43.955532,
+                "Y": -43.95554,
+                "Z": 106.29446
+              },
+              {
+                "X": 43.95554,
+                "Y": -43.955547,
+                "Z": -106.29444
+              },
+              {
+                "X": 43.955532,
+                "Y": 43.955578,
+                "Z": -106.29444
+              },
+              {
+                "X": -0.11252568,
+                "Y": 43.955536,
+                "Z": -106.294464
+              },
+              {
+                "X": 75.124985,
+                "Y": 75.12499,
+                "Z": 75.12501
+              },
+              {
+                "X": 75.124985,
+                "Y": -75.125015,
+                "Z": -75.124985
+              },
+              {
+                "X": 75.125,
+                "Y": 75.12501,
+                "Z": -75.124985
+              },
+              {
+                "X": 75.125,
+                "Y": -75.12501,
+                "Z": 75.124985
+              }
+            ],
+            "IndexData": [
+              0,
+              1,
+              2,
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              4,
+              6,
+              7,
+              4,
+              7,
+              8,
+              4,
+              8,
+              9,
+              4,
+              9,
+              10,
+              4,
+              10,
+              11,
+              12,
+              13,
+              7,
+              12,
+              7,
+              6,
+              14,
+              15,
+              16,
+              14,
+              16,
+              17,
+              18,
+              19,
+              9,
+              18,
+              9,
+              8,
+              20,
+              21,
+              22,
+              20,
+              22,
+              4,
+              13,
+              23,
+              18,
+              13,
+              18,
+              8,
+              13,
+              8,
+              7,
+              24,
+              20,
+              4,
+              24,
+              4,
+              15,
+              24,
+              15,
+              14,
+              21,
+              25,
+              12,
+              21,
+              12,
+              6,
+              21,
+              6,
+              22,
+              26,
+              17,
+              10,
+              26,
+              10,
+              9,
+              26,
+              9,
+              19,
+              26,
+              19,
+              18,
+              26,
+              18,
+              23,
+              26,
+              23,
+              3,
+              26,
+              3,
+              2,
+              25,
+              21,
+              20,
+              25,
+              20,
+              24,
+              25,
+              24,
+              1,
+              25,
+              1,
+              0,
+              25,
+              0,
+              3,
+              25,
+              3,
+              23,
+              25,
+              23,
+              13,
+              25,
+              13,
+              12,
+              24,
+              14,
+              17,
+              24,
+              17,
+              26,
+              24,
+              26,
+              2,
+              24,
+              2,
+              1
+            ],
+            "ElemBox": {
+              "Min": {
+                "X": -0.1125262,
+                "Y": -106.294464,
+                "Z": -106.294464
+              },
+              "Max": {
+                "X": 106.29444,
+                "Y": 106.29446,
+                "Z": 106.29446
+              },
+              "IsValid": 1
+            },
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "DefaultInstance": {
+        "ObjectType": "ECC_WorldStatic",
+        "CollisionProfileName": "BlockAll",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Climb",
+              "Response": "ECR_Block"
+            },
+            {
+              "Channel": "IKGround",
+              "Response": "ECR_Block"
+            }
+          ]
+        }
+      }
+    },
+    "BodySetupGuid": "FBE1612643A75C1FF565CA88DECDCBC8",
+    "CookedFormatData": {
+      "PhysXPC": {
+        "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+        "ElementCount": 53327,
+        "SizeOnDisk": 53327,
+        "OffsetInFile": "0x1D47F"
+      }
+    }
+  },
+  {
+    "Type": "NavCollision",
+    "Name": "NavCollision_0",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavCollision'",
+    "Outer": {
+      "ObjectName": "StaticMesh'Mod_Daniya_Sphere_360001'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Daniya/Mod_Daniya_Sphere_360001.2"
+    },
+    "CookedFormatData": {
+      "NavCollision_X": {
+        "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+        "ElementCount": 1417,
+        "SizeOnDisk": 1417,
+        "OffsetInFile": "0x2A516"
+      }
+    }
+  },
+  {
+    "Type": "StaticMesh",
+    "Name": "Mod_Daniya_Sphere_360001",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMesh'",
+    "Package": "Client/Content/Aki/Effect/Mesh/Daniya/Mod_Daniya_Sphere_360001",
+    "Properties": {
+      "StaticMaterials": [
+        {
+          "MaterialInterface": {
+            "ObjectName": "Material'WorldGridMaterial'",
+            "ObjectPath": "Engine/Content/EngineMaterials/WorldGridMaterial.0"
+          },
+          "MaterialSlotName": "WorldGridMaterial",
+          "ImportedMaterialSlotName": "WorldGridMaterial",
+          "UVChannelData": {
+            "bInitialized": true,
+            "bOverrideDensities": false,
+            "LocalUVDensities": 425.8397,
+            "LocalUVDensities[1]": 282.24396,
+            "LocalUVDensities[2]": 382.68692,
+            "LocalUVDensities[3]": 0.0
+          }
+        }
+      ],
+      "LightmapUVDensity": 382.68692,
+      "LightMapResolution": 64,
+      "LightMapCoordinateIndex": 1,
+      "ExtendedBounds": {
+        "Origin": {
+          "X": 53.097202,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "BoxExtent": {
+          "X": 53.09725,
+          "Y": 106.19446,
+          "Z": 106.19446
+        },
+        "SphereRadius": 118.729034
+      },
+      "KuroRuntimeLODBias_PackedData2": 4194304
+    },
+    "BodySetup": {
+      "ObjectName": "BodySetup'Mod_Daniya_Sphere_360001:BodySetup_0'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Daniya/Mod_Daniya_Sphere_360001.0"
+    },
+    "NavCollision": {
+      "ObjectName": "NavCollision'Mod_Daniya_Sphere_360001:NavCollision_0'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Daniya/Mod_Daniya_Sphere_360001.1"
+    },
+    "LightingGuid": "D9676CAA-4915E593-D9819E8A-CFDD12B5",
+    "RenderData": {
+      "LODs": [
+        {
+          "Sections": [
+            {
+              "MaterialIndex": 0,
+              "FirstIndex": 0,
+              "NumTriangles": 1984,
+              "MinVertexIndex": 0,
+              "MaxVertexIndex": 1086,
+              "bEnableCollision": true,
+              "bCastShadow": true,
+              "bForceOpaque": false,
+              "bVisibleInRayTracing": true
+            }
+          ],
+          "MaxDeviation": 0.0,
+          "PositionVertexBuffer": {
+            "Stride": 12,
+            "NumVertices": 1087
+          },
+          "VertexBuffer": {
+            "NumTexCoords": 2,
+            "NumVertices": 1087,
+            "Strides": -1,
+            "UseHighPrecisionTangentBasis": false,
+            "UseFullPrecisionUVs": false
+          },
+          "ColorVertexBuffer": {
+            "Stride": 0,
+            "NumVertices": 0
+          }
+        }
+      ],
+      "Bounds": {
+        "Origin": {
+          "X": 53.097202,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "BoxExtent": {
+          "X": 53.09725,
+          "Y": 106.19446,
+          "Z": 106.19446
+        },
+        "SphereRadius": 118.729034
+      },
+      "bLODsShareStaticLighting": true,
+      "ScreenSize": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+]

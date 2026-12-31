@@ -1,0 +1,508 @@
+[
+  {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Partol_08AS_26010_MP1",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Package": "Client/Content/Aki/Effect/Materials/MI_MeshParticle/MI_Partol_08AS_26010_MP1",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_AdvancedEffect_DepthFade_MP'",
+        "ObjectPath": "Client/Content/Aki/Render/MaterialInstance/Effect/MeshParticle/MI_AdvancedEffect_DepthFade_MP.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Base_Alpha_Multiply",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4EC398C1-4A9C9CDC-F5F27DB4-5CADF302"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_bUseChannelAsEmissive",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0208A45A-40756943-B5912585-16DBC23D"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_bAddSecond",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "AFB1C02D-4EF7B052-59C997BB-80F8430D"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_NoiseStrength",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "3FDF601B-49507731-22C9F9B3-502789AD"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise_Offset",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": -0.35,
+          "ExpressionGUID": "F33ED66A-4BDA56A7-DC4AFAAD-B460CE78"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise_Strength",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "C8B92E3B-4EE56530-66A5ABA1-821747D7"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask_Rotation",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "7FC4D650-45F98419-6DD5249A-CA11C741"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask_bClamp",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "736DFADF-4DF4E533-6DAD1F93-93FBBB18"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask_NoiseStrength",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "F09897DD-4F6DD195-770083AE-EE66B448"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "WPOMask_Intensity",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "0A313A48-4AF5FD9B-A003E294-4F4A1216"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Opacity_CenterPower",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "3FB89D46-4E593A87-231FD1A9-054B7B5A"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Opacity_CenterIntensity",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.2,
+          "ExpressionGUID": "35A1D5D8-4613D9E5-D9DF948C-373679F7"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "RefractionDepthBias",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Base_UV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 3.0,
+            "B": 0.1,
+            "A": 0.0,
+            "Hex": "59FF59"
+          },
+          "ExpressionGUID": "A34A8C1F-47F13ABE-A1D74085-7F7623AB"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_Refine",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 10.0,
+            "B": 1.0,
+            "A": 0.5,
+            "Hex": "7FFFFFFF"
+          },
+          "ExpressionGUID": "C114E501-4E1C3108-132F9D8F-6229B405"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_ColorTint",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "842B21D4-4CBF2304-190583AD-DEF2F1AC"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_AlphaSwitch",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "6BA472E2-4A361784-10C579AA-C1CB3D4A"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Second_UV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 5.0,
+            "B": 0.02,
+            "A": 0.05,
+            "Hex": "0C59FF26"
+          },
+          "ExpressionGUID": "FE6FDA34-44B47CA4-22CEF6B5-4BD03383"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Second_Contorl",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.85,
+            "G": 3.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "EEFFFF"
+          },
+          "ExpressionGUID": "25AE29FA-47A1CAFB-CC67F2B7-AFF47505"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise_UV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.15,
+            "G": 0.35,
+            "B": 0.02,
+            "A": 0.0,
+            "Hex": "6CA026"
+          },
+          "ExpressionGUID": "3832D2DE-46DFB395-D10D188C-DD3AD388"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask_UVSwitch",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "00FF00"
+          },
+          "ExpressionGUID": "0C94A385-4A22FC08-3479B59D-4516E3F0"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask_UV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "AC86D929-45D3CCFE-1599BBB6-9E426E8D"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask_AlphaSwitch",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "E33EF3F9-40C8581E-C5258FB5-4E78191F"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "WPOMask_UVSwitch",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "E8930D1F-4CDA7DB9-DCC196BD-1C9DB17B"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "WPOMask_UV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "172B801D-4D96CE4E-A0353BBF-9B403C01"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "WPO_MaskChannel",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "00FF00"
+          },
+          "ExpressionGUID": "E33EF3F9-40C8581E-C5258FB5-4E78191F"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Base",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Nebula_15002'",
+            "ObjectPath": "Client/Content/Aki/Effect/Texture/Wenli/T_Nebula_15002.1"
+          },
+          "ExpressionGUID": "6B35B632-487B3B26-2EF2C2A2-234E64EF"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Second",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tile_30017'",
+            "ObjectPath": "Client/Content/Aki/Effect/Texture/Tile/T_Tile_30017.1"
+          },
+          "ExpressionGUID": "0521FBA7-4AFE7FE1-D9670096-BF41FFEC"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Foliage_Noise_M'",
+            "ObjectPath": "Client/Content/Aki/Render/Common/T_Foliage_Noise_M.1"
+          },
+          "ExpressionGUID": "99FC1995-469A91F9-439E579E-3DC6E022"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mask_26014'",
+            "ObjectPath": "Client/Content/Aki/Effect/Texture/Mask/T_Mask_26014.1"
+          },
+          "ExpressionGUID": "58444FE3-474B570F-3B356992-D9402D64"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "WPO_Mask",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tile_30180'",
+            "ObjectPath": "Client/Content/Aki/Effect/Texture/Tile/T_Tile_30180.1"
+          },
+          "ExpressionGUID": "58444FE3-474B570F-3B356992-D9402D64"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "TwoSided": true,
+        "bEnableAdaptiveTessellation": true,
+        "PipelineStateCreationHint": "MPSCH_AsyncNoWait",
+        "BlendMode": "BLEND_Translucent",
+        "ShadingModel": "MSM_Unlit",
+        "OpacityMaskClipValue": 0.3333,
+        "RenderQueue": 200,
+        "bUsedWithNiagaraMeshParticles": true,
+        "bUseFullPrecision": true
+      },
+      "StaticParameters": {
+        "StaticSwitchParameters": [
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseBase",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "F8BF42B2-43277D16-03090495-2070CEC2"
+          },
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseSecondTex",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "6583443F-439D6F4B-A28A90B7-B97702D5"
+          },
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseNoise",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "C219C6CB-43FF0FEF-ADC953A6-93EC2DAB"
+          },
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseMaskTex",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "336ADC93-4EA2E4D5-ED1B4EB3-B5B50BA6"
+          },
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseWPO",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "FE628104-49F62475-BF73419E-B9302A5F"
+          },
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseSecondInMobile",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "15D45241-4A9993F1-F7261EB2-2E1D8044"
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Trans_Protal_360006_MP2_WriteStencil",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Package": "Client/Content/Aki/Effect/Materials/MI_MeshParticle/MI_Trans_Protal_360006_MP2_WriteStencil",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_SimpleEffect_MP'",
+        "ObjectPath": "Client/Content/Aki/Render/MaterialInstance/Effect/MeshParticle/MI_SimpleEffect_MP.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Base_bScreenUV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BF15B44E-46B65E28-E5E402A3-5A69D260"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_Alpha_Multiply",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4EC398C1-4A9C9CDC-F5F27DB4-5CADF302"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_Emissive_Add",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "561C1A47-4BFC2643-B560ECBF-B7973939"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_bUseChannelAsEmissive",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "0208A45A-40756943-B5912585-16DBC23D"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_bAddSecond",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AFB1C02D-4EF7B052-59C997BB-80F8430D"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_Rotation",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "CEDA3D36-426F4A89-73D784B0-9F1D4617"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_bClamp",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "BE0FCF1D-4E6B089C-1E6744A0-AEBFBEC7"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_NoiseStrength",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "3FDF601B-49507731-22C9F9B3-502789AD"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Second_bScreenUV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "9B341C0A-4914F0B7-02D5508E-CACFBCCA"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Second_bClamp",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "4B69B976-45F5FBB7-A222A5A1-19A4D494"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Second_Rotation",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "A05DE737-43AC981A-476A86BD-BA9B7EDB"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise_bScreenUV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A0FC6DF7-4575A69D-4C3BEFA0-CCBB974F"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise_Rotation",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "34845B05-42E17394-29C87CB5-959547C2"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise_Strength",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "C8B92E3B-4EE56530-66A5ABA1-821747D7"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask_bClamp",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "736DFADF-4DF4E533-6DAD1F93-93FBBB18"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Dissolve_Dissolve",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "336635F6-40E1ED9D-EF02AA9B-D417089F"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Dissolve_Smooth",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "40EE3C82-4F413D04-8EF3C580-0F409799"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "DIssolve_Rotation",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "CA55617B-433323B0-C137999B-262D77E8"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Dissolve_NoiseStrength",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "9EE7CFD6-4DFF3E5C-DF775D91-49BC2D16"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "RefractionDepthBias",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Base_UV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.5,
+            "G": 3.0,
+            "B": 0.01,
+            "A": 0.1,
+            "Hex": "19FFFF19"
+          },
+          "ExpressionGUID": "A34A8C1F-47F13ABE-A1D74085-7F7623AB"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_UV_Offset",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "D0BCFCAD-471CCA72-07E3DBB9-1439630D"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_Refine",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 10.0,
+            "B": 2.0,
+            "A": 0.5,
+            "Hex": "7FFFFFFF"
+          },
+          "ExpressionGUID": "C114E501-4E1C3108-132F9D8F-6229B405"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_ColorTint",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.063982,
+            "G": 0.217997,
+            "B": 2.0,
+            "A": 0.0,
+            "Hex": "4781FF"
+          },
+          "ExpressionGUID": "842B21D4-4CBF2304-190583AD-DEF2F1AC"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Base_AlphaSwitch",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "6BA472E2-4A361784-10C579AA-C1CB3D4A"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Second_UV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 4.0,
+            "G": 8.0,
+            "B": 0.05,
+            "A": 0.05,
+            "Hex": "0CFFFF3F"
+          },
+          "ExpressionGUID": "FE6FDA34-44B47CA4-22CEF6B5-4BD03383"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Second_Contorl",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 5.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "00FF00"
+          },
+          "ExpressionGUID": "25AE29FA-47A1CAFB-CC67F2B7-AFF47505"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise_UV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 4.0,
+            "B": -0.12,
+            "A": -0.12,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "3832D2DE-46DFB395-D10D188C-DD3AD388"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask_AlphaSwitch",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "E33EF3F9-40C8581E-C5258FB5-4E78191F"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Dissolve_UV",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 3.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "A68BC94E-47EA769A-B0808E87-C11221AA"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Dissolve_EdgeColor",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "7FEC6B18-430B1C34-716D1E8F-DE1C2B29"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Dissolve_ChannelSwitch",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "B17E2D29-4E39453F-4AF1819F-496D0116"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Base",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Line_Dny_360008'",
+            "ObjectPath": "Client/Content/Aki/Effect/Texture/Spark/T_Line_Dny_360008.1"
+          },
+          "ExpressionGUID": "6B35B632-487B3B26-2EF2C2A2-234E64EF"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Second",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Wenli_230044'",
+            "ObjectPath": "Client/Content/Aki/Effect/Texture/Wenli/T_Wenli_230044.1"
+          },
+          "ExpressionGUID": "0521FBA7-4AFE7FE1-D9670096-BF41FFEC"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Noise",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Normal_Flowmap_40001_2'",
+            "ObjectPath": "Client/Content/Aki/Effect/Texture/Normal/T_Normal_Flowmap_40001_2.0"
+          },
+          "ExpressionGUID": "99FC1995-469A91F9-439E579E-3DC6E022"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+            "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+          },
+          "ExpressionGUID": "58444FE3-474B570F-3B356992-D9402D64"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Dissolve",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tile_360003'",
+            "ObjectPath": "Client/Content/Aki/Effect/Texture/Tile/T_Tile_360003.1"
+          },
+          "ExpressionGUID": "D5EE64B6-4E4285B5-9AE6B3B8-26F7A3D1"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "TwoSided": true,
+        "bEnableAdaptiveTessellation": true,
+        "PipelineStateCreationHint": "MPSCH_AsyncNoWait",
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_Unlit",
+        "OpacityMaskClipValue": 0.3333,
+        "bOverride_RenderQueue": true,
+        "RenderQueue": 65000,
+        "bOverride_IsUsedWithWriteStencil": true,
+        "bIsUsedWithWriteStencil": true,
+        "ForceFightTranslucentOpacity": true,
+        "bUsedWithNiagaraMeshParticles": true,
+        "bOverride_EffectSpaceWrite": true,
+        "bEffectSpaceWrite": true,
+        "bUseFullPrecision": true
+      },
+      "StaticParameters": {
+        "StaticSwitchParameters": [
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseSecondTex",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "6583443F-439D6F4B-A28A90B7-B97702D5"
+          },
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseNoise",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "C219C6CB-43FF0FEF-ADC953A6-93EC2DAB"
+          },
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseDissolve",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "891EC4EA-4E350D02-84661588-6045474B"
+          },
+          {
+            "Value": true,
+            "ParameterInfo": {
+              "Name": "UseSecondInMobile",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            "bOverride": true,
+            "ExpressionGUID": "15D45241-4A9993F1-F7261EB2-2E1D8044"
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "Type": "BodySetup",
+    "Name": "BodySetup_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BodySetup'",
+    "Outer": {
+      "ObjectName": "StaticMesh'Mod_Daniya_HeiDong_360003'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Daniya/Mod_Daniya_HeiDong_360003.2"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "ObjectType": "ECC_WorldStatic",
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "StraightWall_Deprecated",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "C9ED6A334858ADAE24484096F009BA19",
+    "CookedFormatData": {
+      "PhysXPC": {
+        "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+        "ElementCount": 25,
+        "SizeOnDisk": 25,
+        "OffsetInFile": "0x734E"
+      }
+    }
+  },
+  {
+    "Type": "NavCollision",
+    "Name": "NavCollision_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavCollision'",
+    "Outer": {
+      "ObjectName": "StaticMesh'Mod_Daniya_HeiDong_360003'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Daniya/Mod_Daniya_HeiDong_360003.2"
+    },
+    "CookedFormatData": {
+      "NavCollision_X": {
+        "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+        "ElementCount": 21,
+        "SizeOnDisk": 21,
+        "OffsetInFile": "0x73AF"
+      }
+    }
+  },
+  {
+    "Type": "StaticMesh",
+    "Name": "Mod_Daniya_HeiDong_360003",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMesh'",
+    "Package": "Client/Content/Aki/Effect/Mesh/Daniya/Mod_Daniya_HeiDong_360003",
+    "Properties": {
+      "StaticMaterials": [
+        {
+          "MaterialInterface": {
+            "ObjectName": "Material'WorldGridMaterial'",
+            "ObjectPath": "Engine/Content/EngineMaterials/WorldGridMaterial.0"
+          },
+          "MaterialSlotName": "Material #26",
+          "ImportedMaterialSlotName": "Material #26",
+          "UVChannelData": {
+            "bInitialized": true,
+            "bOverrideDensities": false,
+            "LocalUVDensities": 35.589417,
+            "LocalUVDensities[1]": 0.0,
+            "LocalUVDensities[2]": 0.0,
+            "LocalUVDensities[3]": 0.0
+          }
+        }
+      ],
+      "LightmapUVDensity": 35.589417,
+      "LightMapResolution": 64,
+      "ExtendedBounds": {
+        "Origin": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.6002634
+        },
+        "BoxExtent": {
+          "X": 39.80546,
+          "Y": 24.0986,
+          "Z": 0.60026604
+        },
+        "SphereRadius": 39.80999
+      },
+      "KuroRuntimeLODBias_PackedData2": 4194304
+    },
+    "BodySetup": {
+      "ObjectName": "BodySetup'Mod_Daniya_HeiDong_360003:BodySetup_0'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Daniya/Mod_Daniya_HeiDong_360003.0"
+    },
+    "NavCollision": {
+      "ObjectName": "NavCollision'Mod_Daniya_HeiDong_360003:NavCollision_2'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Daniya/Mod_Daniya_HeiDong_360003.1"
+    },
+    "LightingGuid": "113CF180-4488C944-170D80BD-2694A19C",
+    "RenderData": {
+      "LODs": [
+        {
+          "Sections": [
+            {
+              "MaterialIndex": 0,
+              "FirstIndex": 0,
+              "NumTriangles": 800,
+              "MinVertexIndex": 0,
+              "MaxVertexIndex": 504,
+              "bEnableCollision": true,
+              "bCastShadow": true,
+              "bForceOpaque": false,
+              "bVisibleInRayTracing": true
+            }
+          ],
+          "MaxDeviation": 0.0,
+          "PositionVertexBuffer": {
+            "Stride": 12,
+            "NumVertices": 505
+          },
+          "VertexBuffer": {
+            "NumTexCoords": 1,
+            "NumVertices": 505,
+            "Strides": -1,
+            "UseHighPrecisionTangentBasis": false,
+            "UseFullPrecisionUVs": false
+          },
+          "ColorVertexBuffer": {
+            "Stride": 0,
+            "NumVertices": 0
+          }
+        }
+      ],
+      "Bounds": {
+        "Origin": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.6002634
+        },
+        "BoxExtent": {
+          "X": 39.80546,
+          "Y": 24.0986,
+          "Z": 0.60026604
+        },
+        "SphereRadius": 39.80999
+      },
+      "bLODsShareStaticLighting": true,
+      "ScreenSize": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+]

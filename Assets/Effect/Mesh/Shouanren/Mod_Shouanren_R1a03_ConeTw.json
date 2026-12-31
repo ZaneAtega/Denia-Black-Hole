@@ -1,0 +1,174 @@
+[
+  {
+    "Type": "BodySetup",
+    "Name": "BodySetup_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BodySetup'",
+    "Outer": {
+      "ObjectName": "StaticMesh'Mod_Shouanren_R1a03_ConeTw'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Shouanren/Mod_Shouanren_R1a03_ConeTw.2"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "ObjectType": "ECC_WorldStatic",
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "StraightWall_Deprecated",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "EC664AF447EF34B6DC9B599BED808E5A",
+    "CookedFormatData": {
+      "PhysXPC": {
+        "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+        "ElementCount": 25,
+        "SizeOnDisk": 25,
+        "OffsetInFile": "0x41C6"
+      }
+    }
+  },
+  {
+    "Type": "NavCollision",
+    "Name": "NavCollision_4",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavCollision'",
+    "Outer": {
+      "ObjectName": "StaticMesh'Mod_Shouanren_R1a03_ConeTw'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Shouanren/Mod_Shouanren_R1a03_ConeTw.2"
+    },
+    "CookedFormatData": {
+      "NavCollision_X": {
+        "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+        "ElementCount": 21,
+        "SizeOnDisk": 21,
+        "OffsetInFile": "0x4227"
+      }
+    }
+  },
+  {
+    "Type": "StaticMesh",
+    "Name": "Mod_Shouanren_R1a03_ConeTw",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMesh'",
+    "Package": "Client/Content/Aki/Effect/Mesh/Shouanren/Mod_Shouanren_R1a03_ConeTw",
+    "Properties": {
+      "StaticMaterials": [
+        {
+          "MaterialInterface": {
+            "ObjectName": "Material'WorldGridMaterial'",
+            "ObjectPath": "Engine/Content/EngineMaterials/WorldGridMaterial.0"
+          },
+          "MaterialSlotName": "WorldGridMaterial",
+          "ImportedMaterialSlotName": "WorldGridMaterial",
+          "UVChannelData": {
+            "bInitialized": true,
+            "bOverrideDensities": false,
+            "LocalUVDensities": 358.1024,
+            "LocalUVDensities[1]": 0.0,
+            "LocalUVDensities[2]": 0.0,
+            "LocalUVDensities[3]": 0.0
+          }
+        }
+      ],
+      "LightmapUVDensity": 358.1024,
+      "LightMapResolution": 64,
+      "ExtendedBounds": {
+        "Origin": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 7.5
+        },
+        "BoxExtent": {
+          "X": 198.54178,
+          "Y": 200.0,
+          "Z": 7.5
+        },
+        "SphereRadius": 200.14058
+      },
+      "KuroRuntimeLODBias_PackedData2": 4194304
+    },
+    "BodySetup": {
+      "ObjectName": "BodySetup'Mod_Shouanren_R1a03_ConeTw:BodySetup_0'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Shouanren/Mod_Shouanren_R1a03_ConeTw.0"
+    },
+    "NavCollision": {
+      "ObjectName": "NavCollision'Mod_Shouanren_R1a03_ConeTw:NavCollision_4'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Shouanren/Mod_Shouanren_R1a03_ConeTw.1"
+    },
+    "LightingGuid": "D35878A6-4E806444-9482668C-C8385C26",
+    "RenderData": {
+      "LODs": [
+        {
+          "Sections": [
+            {
+              "MaterialIndex": 0,
+              "FirstIndex": 0,
+              "NumTriangles": 312,
+              "MinVertexIndex": 0,
+              "MaxVertexIndex": 188,
+              "bEnableCollision": true,
+              "bCastShadow": true,
+              "bForceOpaque": false,
+              "bVisibleInRayTracing": true
+            }
+          ],
+          "MaxDeviation": 0.0,
+          "PositionVertexBuffer": {
+            "Stride": 12,
+            "NumVertices": 189
+          },
+          "VertexBuffer": {
+            "NumTexCoords": 1,
+            "NumVertices": 189,
+            "Strides": -1,
+            "UseHighPrecisionTangentBasis": false,
+            "UseFullPrecisionUVs": false
+          },
+          "ColorVertexBuffer": {
+            "Stride": 4,
+            "NumVertices": 189
+          }
+        }
+      ],
+      "Bounds": {
+        "Origin": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 7.5
+        },
+        "BoxExtent": {
+          "X": 198.54178,
+          "Y": 200.0,
+          "Z": 7.5
+        },
+        "SphereRadius": 200.14058
+      },
+      "bLODsShareStaticLighting": true,
+      "ScreenSize": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+]

@@ -1,0 +1,486 @@
+{
+ "SH": [
+  {
+   "name": "protal",
+   "mesh": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "quat": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "dyn0": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "dyn1": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Spark/T_Line_Dny_360008.png",
+    "Second": "Assets/Effect/Texture/Wenli/T_Wenli_230044.png",
+    "Mask": "Assets/Render/Common/T_DefaultColorWhite_D.png",
+    "Dissolve": "Assets/Effect/Texture/Tile/T_Tile_360003.png",
+    "Noise": "Assets/Effect/Texture/Normal/T_Normal_Flowmap_40001_2.png"
+   }
+  },
+  {
+   "name": "base",
+   "mesh": null,
+   "color": [
+    1.5722918326160937,
+    6.7587882624094195,
+    10.0,
+    1.0
+   ],
+   "scale": [
+    0.0006607671086155776,
+    0.0006607671086155776,
+    0.0006607671086155776
+   ],
+   "quat": [
+    0.0,
+    0.7071067690849304,
+    0.0,
+    0.7071067690849304
+   ],
+   "dyn0": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "dyn1": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Ring/T_Ring_40005.png",
+    "Second": "Assets/Render/Common/T_DefaultColorWhite_D.png",
+    "Mask": "Assets/Effect/Texture/Mask/T_Mask331_11000_WP70001.png",
+    "Dissolve": "Assets/Effect/Texture/Trail/T_Tile_046.png",
+    "Noise": "Assets/Render/Common/T_DefaultColorWhite_D.png"
+   }
+  },
+  {
+   "name": "bg",
+   "mesh": null,
+   "color": [
+    10.0,
+    10.0,
+    10.0,
+    1.0
+   ],
+   "scale": [
+    0.05000000074505806,
+    0.05000000074505806,
+    0.05000000074505806
+   ],
+   "quat": [
+    0.0,
+    0.7071067690849304,
+    0.0,
+    0.7071067690849304
+   ],
+   "dyn0": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "dyn1": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Wenli/T_Wenli_230044.png",
+    "Second": "Assets/Effect/Texture/Spark/T_Line_Dny_360008.png",
+    "Mask": "Assets/Effect/Texture/Mask/T_Mask331_11000_WP70001.png",
+    "Dissolve": "Assets/Effect/Texture/Trail/T_Tile_046.png",
+    "Noise": "Assets/Effect/Texture/Normal/T_Normal_Flowmap_40001_2.png"
+   }
+  },
+  {
+   "name": "halo",
+   "mesh": "Assets/Effect/Mesh/Shouanren/Mod_Shouanren_R1a03_ConeTw.fbx",
+   "color": [
+    0.0,
+    5.345640182495117,
+    20.0,
+    1.0
+   ],
+   "scale": [
+    1.7999999523162842,
+    2.0,
+    1.7999999523162842
+   ],
+   "quat": [
+    0.0,
+    0.2486899048089981,
+    0.0,
+    0.9685831665992737
+   ],
+   "dyn0": [
+    0.0,
+    0.0,
+    -1.5,
+    0.0
+   ],
+   "dyn1": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Tile/T_Tile_230006.png",
+    "Second": "Assets/Effect/Texture/Tile/T_Tile_190002.png",
+    "Mask": "Assets/Effect/Texture/Mask/T_Mask331_11000_WP70001.png",
+    "Dissolve": "Assets/Effect/Texture/Trail/T_Tile_046.png",
+    "Noise": "Assets/Effect/Texture/Normal/T_Normal_30002.png"
+   }
+  },
+  {
+   "name": "disk",
+   "mesh": "Assets/Effect/Mesh/Daniya/Mod_Daniya_HeiDong_360002.fbx",
+   "color": [
+    3.0,
+    0.49598322808742523,
+    0.3906247615814209,
+    10.0
+   ],
+   "scale": [
+    5.0,
+    5.0,
+    5.0
+   ],
+   "quat": [
+    0.044399600476026535,
+    -0.044399600476026535,
+    0.7057114839553833,
+    -0.7057114839553833
+   ],
+   "dyn0": [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dyn1": [
+    1.100000023841858,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Tile/T_Tile_001.png",
+    "Second": "Assets/Effect/Texture/Tile/T_Tile_90003.png",
+    "Mask": "Assets/Render/Common/T_DefaultColorWhite_D.png",
+    "Dissolve": "Assets/Effect/Texture/Mask/T_Mask_190001.png",
+    "Noise": "Assets/Effect/Texture/Normal/T_Normal_15002.png"
+   }
+  },
+  {
+   "name": "ring",
+   "mesh": "Assets/Effect/Mesh/Daniya/Mod_Daniya_HeiDong_360001.fbx",
+   "color": [
+    1.276039958000183,
+    2.953360080718994,
+    15.0,
+    1.0
+   ],
+   "scale": [
+    6.000000238418579,
+    6.000000238418579,
+    6.000000238418579
+   ],
+   "quat": [
+    0.044399600476026535,
+    -0.044399600476026535,
+    0.7057114839553833,
+    -0.7057114839553833
+   ],
+   "dyn0": [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dyn1": [
+    1.100000023841858,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Tile/T_Tile_Wp18003.png",
+    "Second": "Assets/Effect/Texture/Tile/T_Tile_90003.png",
+    "Mask": "Assets/Render/Common/T_DefaultColorWhite_D.png",
+    "Dissolve": "Assets/Effect/Texture/Trail/T_Trail_680002.png",
+    "Noise": "Assets/Effect/Texture/Normal/T_Normal_007.png"
+   }
+  }
+ ],
+ "SH02": [
+  {
+   "name": "protal",
+   "mesh": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "quat": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "dyn0": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "dyn1": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Spark/T_Line_Dny_360008.png",
+    "Second": "Assets/Effect/Texture/Wenli/T_Wenli_230044.png",
+    "Mask": "Assets/Render/Common/T_DefaultColorWhite_D.png",
+    "Dissolve": "Assets/Effect/Texture/Tile/T_Tile_360003.png",
+    "Noise": "Assets/Effect/Texture/Normal/T_Normal_Flowmap_40001_2.png"
+   }
+  },
+  {
+   "name": "base",
+   "mesh": null,
+   "color": [
+    3.6910165977164495,
+    2.0584170380691895,
+    10.0,
+    1.0
+   ],
+   "scale": [
+    0.0006607671086155776,
+    0.0006607671086155776,
+    0.0006607671086155776
+   ],
+   "quat": [
+    0.0,
+    0.7071067690849304,
+    0.0,
+    0.7071067690849304
+   ],
+   "dyn0": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "dyn1": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Ring/T_Ring_40005.png",
+    "Second": "Assets/Render/Common/T_DefaultColorWhite_D.png",
+    "Mask": "Assets/Effect/Texture/Mask/T_Mask331_11000_WP70001.png",
+    "Dissolve": "Assets/Effect/Texture/Trail/T_Tile_046.png",
+    "Noise": "Assets/Render/Common/T_DefaultColorWhite_D.png"
+   }
+  },
+  {
+   "name": "bg",
+   "mesh": null,
+   "color": [
+    25.0,
+    0.0,
+    3.357330083847046,
+    1.0
+   ],
+   "scale": [
+    0.05000000074505806,
+    0.05000000074505806,
+    0.05000000074505806
+   ],
+   "quat": [
+    0.0,
+    0.7071067690849304,
+    0.0,
+    0.7071067690849304
+   ],
+   "dyn0": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "dyn1": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Wenli/T_Wenli_230044.png",
+    "Second": "Assets/Effect/Texture/Spark/T_Line_Dny_360008.png",
+    "Mask": "Assets/Effect/Texture/Mask/T_Mask331_11000_WP70001.png",
+    "Dissolve": "Assets/Effect/Texture/Trail/T_Tile_046.png",
+    "Noise": "Assets/Effect/Texture/Normal/T_Normal_Flowmap_40001_2.png"
+   }
+  },
+  {
+   "name": "halo",
+   "mesh": "Assets/Effect/Mesh/Shouanren/Mod_Shouanren_R1a03_ConeTw.fbx",
+   "color": [
+    10.066399574279785,
+    4.53000020980835,
+    40.0,
+    1.0
+   ],
+   "scale": [
+    1.7999999523162842,
+    2.0,
+    1.7999999523162842
+   ],
+   "quat": [
+    0.0,
+    0.2486899048089981,
+    0.0,
+    0.9685831665992737
+   ],
+   "dyn0": [
+    0.0,
+    0.0,
+    -1.5,
+    0.0
+   ],
+   "dyn1": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Tile/T_Tile_230006.png",
+    "Second": "Assets/Effect/Texture/Tile/T_Tile_190002.png",
+    "Mask": "Assets/Effect/Texture/Mask/T_Mask331_11000_WP70001.png",
+    "Dissolve": "Assets/Effect/Texture/Trail/T_Tile_046.png",
+    "Noise": "Assets/Effect/Texture/Normal/T_Normal_30002.png"
+   }
+  },
+  {
+   "name": "disk",
+   "mesh": "Assets/Effect/Mesh/Daniya/Mod_Daniya_HeiDong_360002.fbx",
+   "color": [
+    3.0,
+    0.5873512476682663,
+    2.5305524468421936,
+    10.0
+   ],
+   "scale": [
+    5.0,
+    5.0,
+    5.0
+   ],
+   "quat": [
+    0.044399600476026535,
+    -0.044399600476026535,
+    0.7057114839553833,
+    -0.7057114839553833
+   ],
+   "dyn0": [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dyn1": [
+    1.100000023841858,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Tile/T_Tile_001.png",
+    "Second": "Assets/Effect/Texture/Tile/T_Tile_90003.png",
+    "Mask": "Assets/Render/Common/T_DefaultColorWhite_D.png",
+    "Dissolve": "Assets/Effect/Texture/Mask/T_Mask_190001.png",
+    "Noise": "Assets/Effect/Texture/Normal/T_Normal_15002.png"
+   }
+  },
+  {
+   "name": "ring",
+   "mesh": "Assets/Effect/Mesh/Daniya/Mod_Daniya_HeiDong_360001.fbx",
+   "color": [
+    10.0,
+    2.8302299976348877,
+    1.3972100019454956,
+    1.0
+   ],
+   "scale": [
+    6.000000238418579,
+    6.000000238418579,
+    6.000000238418579
+   ],
+   "quat": [
+    0.044399600476026535,
+    -0.044399600476026535,
+    0.7057114839553833,
+    -0.7057114839553833
+   ],
+   "dyn0": [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dyn1": [
+    1.100000023841858,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "textures": {
+    "Base": "Assets/Effect/Texture/Tile/T_Tile_Wp18003.png",
+    "Second": "Assets/Effect/Texture/Tile/T_Tile_90003.png",
+    "Mask": "Assets/Render/Common/T_DefaultColorWhite_D.png",
+    "Dissolve": "Assets/Effect/Texture/Trail/T_Trail_680002.png",
+    "Noise": "Assets/Effect/Texture/Normal/T_Normal_007.png"
+   }
+  }
+ ]
+}

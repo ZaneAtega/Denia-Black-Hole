@@ -1,0 +1,109 @@
+[
+  {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Trans_Chunse_001",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Package": "Client/Content/Aki/Effect/Materials/Inst/MI_Trans_Chunse_001",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_SimpleEffect_Deprecated'",
+        "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/M_SimpleEffect_Deprecated.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Base_bClamp",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "BE0FCF1D-4E6B089C-1E6744A0-AEBFBEC7"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Second_bClamp",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "4B69B976-45F5FBB7-A222A5A1-19A4D494"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Mask_bClamp",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "736DFADF-4DF4E533-6DAD1F93-93FBBB18"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "RefractionDepthBias",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Mask_AlphaSwitch",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "E33EF3F9-40C8581E-C5258FB5-4E78191F"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Dissolve_ChannelSwitch",
+            "Association": "GlobalParameter",
+            "Index": -1,
+            "Flags": 0
+          },
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "B17E2D29-4E39453F-4AF1819F-496D0116"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true,
+        "bEnableAdaptiveTessellation": true,
+        "PipelineStateCreationHint": "MPSCH_AsyncNoWait",
+        "BlendMode": "BLEND_Translucent",
+        "ShadingModel": "MSM_Unlit",
+        "OpacityMaskClipValue": 0.3333,
+        "RenderQueue": 200,
+        "RenderTranslucentOpacity": true,
+        "bOverride_ForceFightTranslucentOpacity": true,
+        "ForceFightTranslucentOpacity": true,
+        "bUsedWithNiagaraSprites": true,
+        "bUsedWithNiagaraRibbons": true,
+        "bUsedWithNiagaraMeshParticles": true,
+        "bUseFullPrecision": true
+      }
+    }
+  }
+]

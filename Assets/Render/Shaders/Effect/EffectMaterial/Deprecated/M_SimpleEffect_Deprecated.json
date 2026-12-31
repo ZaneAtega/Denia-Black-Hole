@@ -1,0 +1,2672 @@
+[
+  {
+    "Type": "Material",
+    "Name": "M_SimpleEffect_Deprecated",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Material'",
+    "Package": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/M_SimpleEffect_Deprecated",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "None",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "ShadingModels": {
+        "ShadingModelField": 1
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "None",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None"
+      },
+      "bEnableSeparateTranslucency": false,
+      "bRenderTranslucentOpacity": true,
+      "bSupportsUBInstancing": false,
+      "bUsedWithNiagaraSprites": true,
+      "bUsedWithNiagaraRibbons": true,
+      "bUsedWithNiagaraMeshParticles": true,
+      "PipelineStateCreationHint": "MPSCH_AsyncNoWait",
+      "bUseFullPrecision": true,
+      "bUseLightmapDirectionality": false,
+      "bUseTranslucencyVertexFog": false,
+      "bSupportRayTracing": false,
+      "StateId": "8915D5BB-43DA277F-AA24DF9B-C6C20DAE",
+      "CachedExpressionData": {
+        "Parameters": {
+          "RuntimeEntries": {
+            "NameHashes": [
+              422883488453094235,
+              654454901294742133,
+              1753777953146293908,
+              2790934102696565016,
+              3379762177936346274,
+              5345162146193847584,
+              5551947522332310916,
+              5891747018584420197,
+              6355989528844310589,
+              6425082483242622460,
+              6768097677503665619,
+              6950827460029733030,
+              6997124623387074002,
+              6997757187088220819,
+              7487148809703554782,
+              8388575425026901685,
+              8493728224199157467,
+              9332780363963265835,
+              9656760723064353081,
+              9693604611557849477,
+              10175274150621266612,
+              10364257324356871696,
+              10388098273263412148,
+              11463037242112692731,
+              11868844243942552555,
+              12387320036160746533,
+              12802958209307248654,
+              12996361697166561271,
+              13008820486376747379,
+              13200923689585125813,
+              13399104985494252014,
+              14268437020933875895,
+              14306105045702804604,
+              14557257033609434614,
+              14601986700180629089,
+              16901610380667468176,
+              16929440324923566314,
+              18148481314010581346,
+              18264817582497104834
+            ],
+            "ParameterInfos": [
+              {
+                "Name": "Dissolve_NoiseStrength",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "CharacterDepthFadeRange",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Mask_Alpha_Multiply",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Noise_Rotation",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Opacity_bVertexAlphaToMask",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve_Smooth",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Second_Rotation",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "LightColorStrength",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Mask_NoiseStrength",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "bInvertNoiseMask",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve_MaskLerp",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Base_Rotation",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve_Invert",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Noise_Strength",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "NiagaraShiftColorParam",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Base_Emissive_Add",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "DistanceScaleMax",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve_Dissolve",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "NoiseMask_bScreenUV",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "CharacterDepthFadeFrom",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "NoiseDistance",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Base_Alpha_Multiply",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Mask_bClamp",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "DitherLerp",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Noise_bScreenUV",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Mask_Invert",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "PreDepthDitherFactor",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "InvertDistanceNoise",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Mask_Rotation",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Second_bClamp",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "BiasScale",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Noise_Offset",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "NoiseMask_Rotation",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "UseParticleAlpha?",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Base_NoiseStrength",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve_UOffset",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve_VOffset",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "DIssolve_Rotation",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Base_bClamp",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              }
+            ],
+            "ExpressionGuids": [
+              "9EE7CFD6-4DFF3E5C-DF775D91-49BC2D16",
+              "DED83ADD-4BE5924B-CD9D18A2-B264DB25",
+              "0A313A48-4AF5FD9B-A003E294-4F4A1216",
+              "34845B05-42E17394-29C87CB5-959547C2",
+              "381D6EF9-4E637439-069024A2-D182E97C",
+              "40EE3C82-4F413D04-8EF3C580-0F409799",
+              "A05DE737-43AC981A-476A86BD-BA9B7EDB",
+              "C8E9CF84-4CDA5E44-2219A1B9-35A33C5F",
+              "F09897DD-4F6DD195-770083AE-EE66B448",
+              "C7E89397-41F0F245-78858AB0-D6E6E4C6",
+              "6194058D-4FBA6DAC-4656DCAD-F962BED0",
+              "CEDA3D36-426F4A89-73D784B0-9F1D4617",
+              "821315FA-426B8B22-69454096-CAA4BC0B",
+              "C8B92E3B-4EE56530-66A5ABA1-821747D7",
+              "F6CD4B85-472D00B0-7361CB83-5B9DAC61",
+              "561C1A47-4BFC2643-B560ECBF-B7973939",
+              "57B878B1-48DB0957-B111C2BF-EA320E83",
+              "336635F6-40E1ED9D-EF02AA9B-D417089F",
+              "E18C4010-4B37EDB1-99F9FFB9-BF5A4111",
+              "B923DA64-437734CA-18A53EB1-71E900DD",
+              "6B1AE0A3-4B597F93-4D7B4A94-D1566A2E",
+              "4EC398C1-4A9C9CDC-F5F27DB4-5CADF302",
+              "736DFADF-4DF4E533-6DAD1F93-93FBBB18",
+              "22C4021E-4C1747F9-778979B0-97EF1166",
+              "A0FC6DF7-4575A69D-4C3BEFA0-CCBB974F",
+              "94311D81-43ACAC3E-13B59D83-C180D8C8",
+              "42496D45-43003E91-67BB12BB-FD3E8D6D",
+              "8CA122AD-4A4C8F9F-403BE195-A7E43FCA",
+              "7FC4D650-45F98419-6DD5249A-CA11C741",
+              "4B69B976-45F5FBB7-A222A5A1-19A4D494",
+              "6B821B06-4FC80FE2-F27DEA92-AD90FC71",
+              "F33ED66A-4BDA56A7-DC4AFAAD-B460CE78",
+              "6D621CBC-4FD580D1-920ECA81-AA58C480",
+              "64F9B101-40B92610-384C8493-390B5625",
+              "3FDF601B-49507731-22C9F9B3-502789AD",
+              "1E24CCBD-4FAD8FF9-CB991982-FD205F48",
+              "C0DF6657-4C653714-20242A95-31ECA97C",
+              "CA55617B-433323B0-C137999B-262D77E8",
+              "BE0FCF1D-4E6B089C-1E6744A0-AEBFBEC7"
+            ],
+            "Overrides": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "RuntimeEntries[1]": {
+            "NameHashes": [
+              1710861677996301798,
+              1982901642102537865,
+              3196387729697961166,
+              3306299308490305447,
+              4779801194036436204,
+              5192296183976743733,
+              5196154605244237514,
+              6500804499291026833,
+              6957739772775686559,
+              7014355478660899888,
+              7196599074068184846,
+              7707773982723660675,
+              7743351066513234513,
+              8231682121960064431,
+              8301491565225614646,
+              8437075849389414155,
+              10483020309355797354,
+              10725581043968385610,
+              11121971120384441376,
+              11919922234922189694,
+              13173127413147604560,
+              13749923835082505342,
+              14979287555204491755
+            ],
+            "ParameterInfos": [
+              {
+                "Name": "Second_Contorl",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Base_Refine",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve_ChannelSwitch",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Mask_UV",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Noise_UV",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Base_ColorTint",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Mask_AlphaSwitch",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Second_ColorTint",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "NoiseMask_UVSwitch",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "SkyColorAdjust",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Second_UVSwitch",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Base_UVSwitch",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "NoiseMask_UV",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve_UVSwitch",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "NiagaraShiftLowGrayColor",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Second_UV",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Mask_UVSwitch",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve_EdgeColor",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "NiagaraShiftHighGrayColor",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve_UV",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "MainColorAdjust",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Noise_UVSwitch",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Base_UV",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              }
+            ],
+            "ExpressionGuids": [
+              "25AE29FA-47A1CAFB-CC67F2B7-AFF47505",
+              "C114E501-4E1C3108-132F9D8F-6229B405",
+              "B17E2D29-4E39453F-4AF1819F-496D0116",
+              "0764C553-42D124D8-71B0069F-81D030CE",
+              "3832D2DE-46DFB395-D10D188C-DD3AD388",
+              "842B21D4-4CBF2304-190583AD-DEF2F1AC",
+              "E33EF3F9-40C8581E-C5258FB5-4E78191F",
+              "ED9FA6CF-48950B6E-4CC5F292-B1906DFA",
+              "B16FB07E-469AFFFF-E7B5ED9F-AD3A4018",
+              "B2573BE5-4445A4D9-71F47997-D1417AE8",
+              "BC9838DF-468C94C0-997CB19E-53B98B6A",
+              "25CBBFA7-4A91D131-577CAAB3-41B6E0BB",
+              "DC209283-4F08A5BD-5D0F84B8-4EB9B378",
+              "26AB4BFB-436FFA4C-2107F1BB-593D6F7A",
+              "5EF68FF0-4456BACD-A4173087-3BD3C1B9",
+              "2D63673F-47C35A72-A4011BB9-E911F490",
+              "8C5CCCEE-4642E3B2-0B024586-0255B41D",
+              "7FEC6B18-430B1C34-716D1E8F-DE1C2B29",
+              "7E78C938-4323345F-B16FE0AC-D09B4581",
+              "2351FD3D-485C06D1-77F69498-B556AE7F",
+              "597F1B89-44D2D27D-5CE0A280-E4813C39",
+              "42B836EB-4089B05B-C532ABB8-1CB37E61",
+              "76D1D9A2-42E12348-5277088A-708C72FD"
+            ],
+            "Overrides": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "RuntimeEntries[2]": {
+            "NameHashes": [
+              808274885655307101,
+              8198569358239374743,
+              9707457481137376504,
+              10866552716484130631,
+              15416496549873643388,
+              15842333527286032412
+            ],
+            "ParameterInfos": [
+              {
+                "Name": "Noise",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Mask",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Dissolve",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "NoiseMask",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Base",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              },
+              {
+                "Name": "Second",
+                "Association": "GlobalParameter",
+                "Index": -1,
+                "Flags": 0
+              }
+            ],
+            "ExpressionGuids": [
+              "99FC1995-469A91F9-439E579E-3DC6E022",
+              "58444FE3-474B570F-3B356992-D9402D64",
+              "D5EE64B6-4E4285B5-9AE6B3B8-26F7A3D1",
+              "003568A0-4C52766C-8A18B18F-9662A7FC",
+              "6B35B632-487B3B26-2EF2C2A2-234E64EF",
+              "0521FBA7-4AFE7FE1-D9670096-BF41FFEC"
+            ],
+            "Overrides": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "ScalarValues": [
+            0.0,
+            300.0,
+            1.0,
+            0.0,
+            0.0,
+            5.0,
+            0.0,
+            0.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            500.0,
+            1024.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "VectorValues": [
+            {
+              "R": 0.0,
+              "G": 1.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "00FF00"
+            },
+            {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 1.0,
+              "A": 0.5,
+              "Hex": "7FFFFFFF"
+            },
+            {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FF0000"
+            },
+            {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FFFF00"
+            },
+            {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FFFF00"
+            },
+            {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 1.0,
+              "A": 0.0,
+              "Hex": "FFFFFF"
+            },
+            {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FF0000"
+            },
+            {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 1.0,
+              "A": 1.0,
+              "Hex": "FFFFFF"
+            },
+            {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FF0000"
+            },
+            {
+              "R": 0.536458,
+              "G": 0.536458,
+              "B": 0.536458,
+              "A": 0.0,
+              "Hex": "C2C2C2"
+            },
+            {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FF0000"
+            },
+            {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FF0000"
+            },
+            {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FFFF00"
+            },
+            {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FF0000"
+            },
+            {
+              "R": 0.0,
+              "G": 0.0,
+              "B": 0.0,
+              "A": 1.0,
+              "Hex": "000000"
+            },
+            {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FFFF00"
+            },
+            {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FF0000"
+            },
+            {
+              "R": 0.0,
+              "G": 0.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "000000"
+            },
+            {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 1.0,
+              "A": 1.0,
+              "Hex": "FF00FF"
+            },
+            {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FFFF00"
+            },
+            {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 1.0,
+              "A": 0.0,
+              "Hex": "FFFFFF"
+            },
+            {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FF0000"
+            },
+            {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 0.0,
+              "A": 0.0,
+              "Hex": "FFFF00"
+            }
+          ],
+          "TextureValues": [
+            {
+              "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+              "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+            },
+            {
+              "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+              "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+            },
+            {
+              "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+              "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+            },
+            {
+              "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+              "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+            },
+            {
+              "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+              "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+            },
+            {
+              "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+              "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+            }
+          ]
+        },
+        "ReferencedTextures": [
+          {
+            "ObjectName": "Texture2D'Good64x64TilingNoiseHighFreq'",
+            "ObjectPath": "Engine/Content/EngineMaterials/Good64x64TilingNoiseHighFreq.0"
+          },
+          {
+            "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+            "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+          }
+        ],
+        "FunctionInfos": [
+          {
+            "StateId": "E77AA583-4BCA1C4B-27C2199B-6AD70BD1",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_ParticleColor'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_ParticleColor.0"
+            }
+          },
+          {
+            "StateId": "BC88B632-4E826B18-19AAE588-DF868FBB",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_Effect_LightColor'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_Effect_LightColor.0"
+            }
+          },
+          {
+            "StateId": "71028A8D-47BF4037-3A3A0B8A-D7B60E53",
+            "Function": {
+              "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs.0"
+            }
+          },
+          {
+            "StateId": "22D58D0F-45CC84AB-89A3628B-351D83C8",
+            "Function": {
+              "ObjectName": "MaterialFunction'DitherTemporalAA'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA.0"
+            }
+          },
+          {
+            "StateId": "9D94AED1-4776999F-EC0E2FA8-4FEBD3D2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_Effect_SceneColorTint'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/MaterialFunction/Common/MF_Effect_SceneColorTint.0"
+            }
+          },
+          {
+            "StateId": "D63A768D-461E8732-11AF7A80-1D628B7A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_NiagaraColorShift'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_NiagaraColorShift.0"
+            }
+          },
+          {
+            "StateId": "71028A8D-47BF4037-3A3A0B8A-D7B60E53",
+            "Function": {
+              "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs.0"
+            }
+          },
+          {
+            "StateId": "22D58D0F-45CC84AB-89A3628B-351D83C8",
+            "Function": {
+              "ObjectName": "MaterialFunction'DitherTemporalAA'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA.0"
+            }
+          },
+          {
+            "StateId": "5B41C796-4D4D990B-8715CA97-E134A11C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MA_Effect_GlobalSetting'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MA_Effect_GlobalSetting.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UVSwitch'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+            }
+          },
+          {
+            "StateId": "41366801-4953B936-7513F48C-2DB636F8",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SimpleTextureUV'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_SimpleTextureUV.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+            "Function": {
+              "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.0"
+            }
+          },
+          {
+            "StateId": "27042758-4D037C38-6A8326BA-756B6AEF",
+            "Function": {
+              "ObjectName": "MaterialFunction'MultiplyAdd'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd.0"
+            }
+          },
+          {
+            "StateId": "27042758-4D037C38-6A8326BA-756B6AEF",
+            "Function": {
+              "ObjectName": "MaterialFunction'MultiplyAdd'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UVSwitch'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "41366801-4953B936-7513F48C-2DB636F8",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SimpleTextureUV'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_SimpleTextureUV.0"
+            }
+          },
+          {
+            "StateId": "9B9E0DA6-420BBB21-B1E437BE-3CF45BC0",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_ScreenObjectUV'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/MaterialFunction/Common/MF_ScreenObjectUV.0"
+            }
+          },
+          {
+            "StateId": "EE962C7A-45F92474-C325948A-77FB5A9C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_Effect_Noise'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_Effect_Noise.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "BE66746E-49EFEB2C-27A3EDAF-9BE19A7C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_TextureUV'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_TextureUV.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UVSwitch'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+            }
+          },
+          {
+            "StateId": "26EEBBE8-4601FD00-4CE72586-3070E18A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_TextureRefine'",
+              "ObjectPath": "Client/Content/Aki/Effect/Materials/Mat/Function/MF_TextureRefine.0"
+            }
+          },
+          {
+            "StateId": "A542433B-41EF2C84-3B3D61BA-39E46989",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_Effect_BaseTex_Deprecated'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/Function/MF_Effect_BaseTex_Deprecated.0"
+            }
+          },
+          {
+            "StateId": "E738E4A3-484620F2-C17BD9B9-5F08E395",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_Dissolve_Base'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_Dissolve_Base.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "BE66746E-49EFEB2C-27A3EDAF-9BE19A7C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_TextureUV'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_TextureUV.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UVSwitch'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+            }
+          },
+          {
+            "StateId": "8CDE1409-4F6A88FB-281D899B-CF7470B9",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_Effect_Dissove_Deprecated'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/Function/MF_Effect_Dissove_Deprecated.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "BE66746E-49EFEB2C-27A3EDAF-9BE19A7C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_TextureUV'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_TextureUV.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UVSwitch'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+            }
+          },
+          {
+            "StateId": "C59D7A0D-4D420FF3-F55F90B8-A4BD1634",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_Effect_Mask_Deprecated'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/Function/MF_Effect_Mask_Deprecated.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "BE66746E-49EFEB2C-27A3EDAF-9BE19A7C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_TextureUV'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_TextureUV.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UVSwitch'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+            }
+          },
+          {
+            "StateId": "FE1013F3-4FF400F3-7A62A9B9-E4488C1C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_Effect_Second_Deprecated'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/Function/MF_Effect_Second_Deprecated.0"
+            }
+          },
+          {
+            "StateId": "9368C916-4DF5D098-E9588EB3-E360E8E7",
+            "Function": {
+              "ObjectName": "MaterialFunction'MA_EffectBase_Deprecated'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/Function/MA_EffectBase_Deprecated.0"
+            }
+          }
+        ],
+        "ParameterCollectionInfos": [
+          {
+            "StateId": "B59D8028-46665841-805AE99C-F2833ABE",
+            "ParameterCollection": {
+              "ObjectName": "MaterialParameterCollection'CloudCardCollection'",
+              "ObjectPath": "Client/Content/Aki/Render/Shaders/SceneObjMatLib/MatFunc/CloudCardCollection.0"
+            }
+          },
+          {
+            "StateId": "FCB65D9E-4C9EAB27-F61D1385-2D46F9D9",
+            "ParameterCollection": {
+              "ObjectName": "MaterialParameterCollection'MPC_GlobalShaderParameters'",
+              "ObjectPath": "Client/Content/Aki/Render/Data/MPC_GlobalShaderParameters.0"
+            }
+          }
+        ],
+        "DynamicParameterNames": [
+          "Base Offset",
+          "Mask Offset",
+          "Noise Strength Multiply",
+          "Second Offset"
+        ],
+        "QualityLevelsUsed": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "QualityLevelsUsedFeatureLevelMask": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "CachedExpressionData": {
+      "Parameters": {
+        "RuntimeEntries": {
+          "NameHashes": [
+            422883488453094235,
+            654454901294742133,
+            1753777953146293908,
+            2790934102696565016,
+            3379762177936346274,
+            5345162146193847584,
+            5551947522332310916,
+            5891747018584420197,
+            6355989528844310589,
+            6425082483242622460,
+            6768097677503665619,
+            6950827460029733030,
+            6997124623387074002,
+            6997757187088220819,
+            7487148809703554782,
+            8388575425026901685,
+            8493728224199157467,
+            9332780363963265835,
+            9656760723064353081,
+            9693604611557849477,
+            10175274150621266612,
+            10364257324356871696,
+            10388098273263412148,
+            11463037242112692731,
+            11868844243942552555,
+            12387320036160746533,
+            12802958209307248654,
+            12996361697166561271,
+            13008820486376747379,
+            13200923689585125813,
+            13399104985494252014,
+            14268437020933875895,
+            14306105045702804604,
+            14557257033609434614,
+            14601986700180629089,
+            16901610380667468176,
+            16929440324923566314,
+            18148481314010581346,
+            18264817582497104834
+          ],
+          "ParameterInfos": [
+            {
+              "Name": "Dissolve_NoiseStrength",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "CharacterDepthFadeRange",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Mask_Alpha_Multiply",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Noise_Rotation",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Opacity_bVertexAlphaToMask",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve_Smooth",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Second_Rotation",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "LightColorStrength",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Mask_NoiseStrength",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "bInvertNoiseMask",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve_MaskLerp",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Base_Rotation",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve_Invert",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Noise_Strength",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "NiagaraShiftColorParam",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Base_Emissive_Add",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "DistanceScaleMax",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve_Dissolve",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "NoiseMask_bScreenUV",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "CharacterDepthFadeFrom",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "NoiseDistance",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Base_Alpha_Multiply",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Mask_bClamp",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "DitherLerp",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Noise_bScreenUV",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Mask_Invert",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "PreDepthDitherFactor",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "InvertDistanceNoise",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Mask_Rotation",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Second_bClamp",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "BiasScale",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Noise_Offset",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "NoiseMask_Rotation",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "UseParticleAlpha?",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Base_NoiseStrength",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve_UOffset",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve_VOffset",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "DIssolve_Rotation",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Base_bClamp",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            }
+          ],
+          "ExpressionGuids": [
+            "9EE7CFD6-4DFF3E5C-DF775D91-49BC2D16",
+            "DED83ADD-4BE5924B-CD9D18A2-B264DB25",
+            "0A313A48-4AF5FD9B-A003E294-4F4A1216",
+            "34845B05-42E17394-29C87CB5-959547C2",
+            "381D6EF9-4E637439-069024A2-D182E97C",
+            "40EE3C82-4F413D04-8EF3C580-0F409799",
+            "A05DE737-43AC981A-476A86BD-BA9B7EDB",
+            "C8E9CF84-4CDA5E44-2219A1B9-35A33C5F",
+            "F09897DD-4F6DD195-770083AE-EE66B448",
+            "C7E89397-41F0F245-78858AB0-D6E6E4C6",
+            "6194058D-4FBA6DAC-4656DCAD-F962BED0",
+            "CEDA3D36-426F4A89-73D784B0-9F1D4617",
+            "821315FA-426B8B22-69454096-CAA4BC0B",
+            "C8B92E3B-4EE56530-66A5ABA1-821747D7",
+            "F6CD4B85-472D00B0-7361CB83-5B9DAC61",
+            "561C1A47-4BFC2643-B560ECBF-B7973939",
+            "57B878B1-48DB0957-B111C2BF-EA320E83",
+            "336635F6-40E1ED9D-EF02AA9B-D417089F",
+            "E18C4010-4B37EDB1-99F9FFB9-BF5A4111",
+            "B923DA64-437734CA-18A53EB1-71E900DD",
+            "6B1AE0A3-4B597F93-4D7B4A94-D1566A2E",
+            "4EC398C1-4A9C9CDC-F5F27DB4-5CADF302",
+            "736DFADF-4DF4E533-6DAD1F93-93FBBB18",
+            "22C4021E-4C1747F9-778979B0-97EF1166",
+            "A0FC6DF7-4575A69D-4C3BEFA0-CCBB974F",
+            "94311D81-43ACAC3E-13B59D83-C180D8C8",
+            "42496D45-43003E91-67BB12BB-FD3E8D6D",
+            "8CA122AD-4A4C8F9F-403BE195-A7E43FCA",
+            "7FC4D650-45F98419-6DD5249A-CA11C741",
+            "4B69B976-45F5FBB7-A222A5A1-19A4D494",
+            "6B821B06-4FC80FE2-F27DEA92-AD90FC71",
+            "F33ED66A-4BDA56A7-DC4AFAAD-B460CE78",
+            "6D621CBC-4FD580D1-920ECA81-AA58C480",
+            "64F9B101-40B92610-384C8493-390B5625",
+            "3FDF601B-49507731-22C9F9B3-502789AD",
+            "1E24CCBD-4FAD8FF9-CB991982-FD205F48",
+            "C0DF6657-4C653714-20242A95-31ECA97C",
+            "CA55617B-433323B0-C137999B-262D77E8",
+            "BE0FCF1D-4E6B089C-1E6744A0-AEBFBEC7"
+          ],
+          "Overrides": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "RuntimeEntries[1]": {
+          "NameHashes": [
+            1710861677996301798,
+            1982901642102537865,
+            3196387729697961166,
+            3306299308490305447,
+            4779801194036436204,
+            5192296183976743733,
+            5196154605244237514,
+            6500804499291026833,
+            6957739772775686559,
+            7014355478660899888,
+            7196599074068184846,
+            7707773982723660675,
+            7743351066513234513,
+            8231682121960064431,
+            8301491565225614646,
+            8437075849389414155,
+            10483020309355797354,
+            10725581043968385610,
+            11121971120384441376,
+            11919922234922189694,
+            13173127413147604560,
+            13749923835082505342,
+            14979287555204491755
+          ],
+          "ParameterInfos": [
+            {
+              "Name": "Second_Contorl",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Base_Refine",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve_ChannelSwitch",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Mask_UV",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Noise_UV",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Base_ColorTint",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Mask_AlphaSwitch",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Second_ColorTint",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "NoiseMask_UVSwitch",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "SkyColorAdjust",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Second_UVSwitch",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Base_UVSwitch",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "NoiseMask_UV",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve_UVSwitch",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "NiagaraShiftLowGrayColor",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Second_UV",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Mask_UVSwitch",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve_EdgeColor",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "NiagaraShiftHighGrayColor",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve_UV",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "MainColorAdjust",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Noise_UVSwitch",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Base_UV",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            }
+          ],
+          "ExpressionGuids": [
+            "25AE29FA-47A1CAFB-CC67F2B7-AFF47505",
+            "C114E501-4E1C3108-132F9D8F-6229B405",
+            "B17E2D29-4E39453F-4AF1819F-496D0116",
+            "0764C553-42D124D8-71B0069F-81D030CE",
+            "3832D2DE-46DFB395-D10D188C-DD3AD388",
+            "842B21D4-4CBF2304-190583AD-DEF2F1AC",
+            "E33EF3F9-40C8581E-C5258FB5-4E78191F",
+            "ED9FA6CF-48950B6E-4CC5F292-B1906DFA",
+            "B16FB07E-469AFFFF-E7B5ED9F-AD3A4018",
+            "B2573BE5-4445A4D9-71F47997-D1417AE8",
+            "BC9838DF-468C94C0-997CB19E-53B98B6A",
+            "25CBBFA7-4A91D131-577CAAB3-41B6E0BB",
+            "DC209283-4F08A5BD-5D0F84B8-4EB9B378",
+            "26AB4BFB-436FFA4C-2107F1BB-593D6F7A",
+            "5EF68FF0-4456BACD-A4173087-3BD3C1B9",
+            "2D63673F-47C35A72-A4011BB9-E911F490",
+            "8C5CCCEE-4642E3B2-0B024586-0255B41D",
+            "7FEC6B18-430B1C34-716D1E8F-DE1C2B29",
+            "7E78C938-4323345F-B16FE0AC-D09B4581",
+            "2351FD3D-485C06D1-77F69498-B556AE7F",
+            "597F1B89-44D2D27D-5CE0A280-E4813C39",
+            "42B836EB-4089B05B-C532ABB8-1CB37E61",
+            "76D1D9A2-42E12348-5277088A-708C72FD"
+          ],
+          "Overrides": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "RuntimeEntries[2]": {
+          "NameHashes": [
+            808274885655307101,
+            8198569358239374743,
+            9707457481137376504,
+            10866552716484130631,
+            15416496549873643388,
+            15842333527286032412
+          ],
+          "ParameterInfos": [
+            {
+              "Name": "Noise",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Mask",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Dissolve",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "NoiseMask",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Base",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            },
+            {
+              "Name": "Second",
+              "Association": "GlobalParameter",
+              "Index": -1,
+              "Flags": 0
+            }
+          ],
+          "ExpressionGuids": [
+            "99FC1995-469A91F9-439E579E-3DC6E022",
+            "58444FE3-474B570F-3B356992-D9402D64",
+            "D5EE64B6-4E4285B5-9AE6B3B8-26F7A3D1",
+            "003568A0-4C52766C-8A18B18F-9662A7FC",
+            "6B35B632-487B3B26-2EF2C2A2-234E64EF",
+            "0521FBA7-4AFE7FE1-D9670096-BF41FFEC"
+          ],
+          "Overrides": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "ScalarValues": [
+          0.0,
+          300.0,
+          1.0,
+          0.0,
+          0.0,
+          5.0,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.15,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          500.0,
+          1024.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "VectorValues": [
+          {
+            "R": 0.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "00FF00"
+          },
+          {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.5,
+            "Hex": "7FFFFFFF"
+          },
+          {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          {
+            "R": 0.536458,
+            "G": 0.536458,
+            "B": 0.536458,
+            "A": 0.0,
+            "Hex": "C2C2C2"
+          },
+          {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FF00FF"
+          },
+          {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          }
+        ],
+        "TextureValues": [
+          {
+            "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+            "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+          },
+          {
+            "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+            "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+          },
+          {
+            "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+            "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+          },
+          {
+            "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+            "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+          },
+          {
+            "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+            "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+          },
+          {
+            "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+            "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+          }
+        ]
+      },
+      "ReferencedTextures": [
+        {
+          "ObjectName": "Texture2D'Good64x64TilingNoiseHighFreq'",
+          "ObjectPath": "Engine/Content/EngineMaterials/Good64x64TilingNoiseHighFreq.0"
+        },
+        {
+          "ObjectName": "Texture2D'T_DefaultColorWhite_D'",
+          "ObjectPath": "Client/Content/Aki/Render/Common/T_DefaultColorWhite_D.0"
+        }
+      ],
+      "FunctionInfos": [
+        {
+          "StateId": "E77AA583-4BCA1C4B-27C2199B-6AD70BD1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ParticleColor'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_ParticleColor.0"
+          }
+        },
+        {
+          "StateId": "BC88B632-4E826B18-19AAE588-DF868FBB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Effect_LightColor'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_Effect_LightColor.0"
+          }
+        },
+        {
+          "StateId": "71028A8D-47BF4037-3A3A0B8A-D7B60E53",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs.0"
+          }
+        },
+        {
+          "StateId": "22D58D0F-45CC84AB-89A3628B-351D83C8",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA.0"
+          }
+        },
+        {
+          "StateId": "9D94AED1-4776999F-EC0E2FA8-4FEBD3D2",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Effect_SceneColorTint'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/MaterialFunction/Common/MF_Effect_SceneColorTint.0"
+          }
+        },
+        {
+          "StateId": "D63A768D-461E8732-11AF7A80-1D628B7A",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_NiagaraColorShift'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_NiagaraColorShift.0"
+          }
+        },
+        {
+          "StateId": "71028A8D-47BF4037-3A3A0B8A-D7B60E53",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs.0"
+          }
+        },
+        {
+          "StateId": "22D58D0F-45CC84AB-89A3628B-351D83C8",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA.0"
+          }
+        },
+        {
+          "StateId": "5B41C796-4D4D990B-8715CA97-E134A11C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MA_Effect_GlobalSetting'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MA_Effect_GlobalSetting.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UVSwitch'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+          }
+        },
+        {
+          "StateId": "41366801-4953B936-7513F48C-2DB636F8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SimpleTextureUV'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_SimpleTextureUV.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.0"
+          }
+        },
+        {
+          "StateId": "27042758-4D037C38-6A8326BA-756B6AEF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiplyAdd'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd.0"
+          }
+        },
+        {
+          "StateId": "27042758-4D037C38-6A8326BA-756B6AEF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiplyAdd'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd.0"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UVSwitch'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+          }
+        },
+        {
+          "StateId": "41366801-4953B936-7513F48C-2DB636F8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SimpleTextureUV'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_SimpleTextureUV.0"
+          }
+        },
+        {
+          "StateId": "9B9E0DA6-420BBB21-B1E437BE-3CF45BC0",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ScreenObjectUV'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/MaterialFunction/Common/MF_ScreenObjectUV.0"
+          }
+        },
+        {
+          "StateId": "EE962C7A-45F92474-C325948A-77FB5A9C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Effect_Noise'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_Effect_Noise.0"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+          }
+        },
+        {
+          "StateId": "BE66746E-49EFEB2C-27A3EDAF-9BE19A7C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_TextureUV'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_TextureUV.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UVSwitch'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+          }
+        },
+        {
+          "StateId": "26EEBBE8-4601FD00-4CE72586-3070E18A",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_TextureRefine'",
+            "ObjectPath": "Client/Content/Aki/Effect/Materials/Mat/Function/MF_TextureRefine.0"
+          }
+        },
+        {
+          "StateId": "A542433B-41EF2C84-3B3D61BA-39E46989",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Effect_BaseTex_Deprecated'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/Function/MF_Effect_BaseTex_Deprecated.0"
+          }
+        },
+        {
+          "StateId": "E738E4A3-484620F2-C17BD9B9-5F08E395",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Dissolve_Base'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_Dissolve_Base.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+          }
+        },
+        {
+          "StateId": "BE66746E-49EFEB2C-27A3EDAF-9BE19A7C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_TextureUV'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_TextureUV.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UVSwitch'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+          }
+        },
+        {
+          "StateId": "8CDE1409-4F6A88FB-281D899B-CF7470B9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Effect_Dissove_Deprecated'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/Function/MF_Effect_Dissove_Deprecated.0"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+          }
+        },
+        {
+          "StateId": "BE66746E-49EFEB2C-27A3EDAF-9BE19A7C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_TextureUV'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_TextureUV.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UVSwitch'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+          }
+        },
+        {
+          "StateId": "C59D7A0D-4D420FF3-F55F90B8-A4BD1634",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Effect_Mask_Deprecated'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/Function/MF_Effect_Mask_Deprecated.0"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+          }
+        },
+        {
+          "StateId": "BE66746E-49EFEB2C-27A3EDAF-9BE19A7C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_TextureUV'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_TextureUV.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "321D73B5-4D33DDBA-56232084-DF57C074",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UVSwitch'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Function/MF_UVSwitch.0"
+          }
+        },
+        {
+          "StateId": "FE1013F3-4FF400F3-7A62A9B9-E4488C1C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Effect_Second_Deprecated'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/Function/MF_Effect_Second_Deprecated.0"
+          }
+        },
+        {
+          "StateId": "9368C916-4DF5D098-E9588EB3-E360E8E7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MA_EffectBase_Deprecated'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/Deprecated/Function/MA_EffectBase_Deprecated.0"
+          }
+        }
+      ],
+      "ParameterCollectionInfos": [
+        {
+          "StateId": "B59D8028-46665841-805AE99C-F2833ABE",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'CloudCardCollection'",
+            "ObjectPath": "Client/Content/Aki/Render/Shaders/SceneObjMatLib/MatFunc/CloudCardCollection.0"
+          }
+        },
+        {
+          "StateId": "FCB65D9E-4C9EAB27-F61D1385-2D46F9D9",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'MPC_GlobalShaderParameters'",
+            "ObjectPath": "Client/Content/Aki/Render/Data/MPC_GlobalShaderParameters.0"
+          }
+        }
+      ],
+      "DynamicParameterNames": [
+        "Base Offset",
+        "Mask Offset",
+        "Noise Strength Multiply",
+        "Second Offset"
+      ],
+      "QualityLevelsUsed": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "QualityLevelsUsedFeatureLevelMask": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+]

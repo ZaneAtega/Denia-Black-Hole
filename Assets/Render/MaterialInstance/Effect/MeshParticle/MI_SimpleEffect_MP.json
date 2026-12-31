@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_SimpleEffect_MP",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Package": "Client/Content/Aki/Render/MaterialInstance/Effect/MeshParticle/MI_SimpleEffect_MP",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_SimpleEffect_MP'",
+        "ObjectPath": "Client/Content/Aki/Render/Shaders/Effect/EffectMaterial/MeshParticle/M_SimpleEffect_MP.0"
+      },
+      "BasePropertyOverrides": {
+        "bEnableAdaptiveTessellation": true,
+        "PipelineStateCreationHint": "MPSCH_AsyncNoWait",
+        "BlendMode": "BLEND_Translucent",
+        "ShadingModel": "MSM_Unlit",
+        "OpacityMaskClipValue": 0.3333,
+        "RenderQueue": 200,
+        "ForceFightTranslucentOpacity": true,
+        "bUsedWithNiagaraMeshParticles": true,
+        "bUseFullPrecision": true
+      },
+      "TextureStreamingData": [
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "T_DefaultColorWhite_D"
+        }
+      ]
+    }
+  }
+]

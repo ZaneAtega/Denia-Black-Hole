@@ -1,0 +1,174 @@
+[
+  {
+    "Type": "BodySetup",
+    "Name": "BodySetup_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BodySetup'",
+    "Outer": {
+      "ObjectName": "StaticMesh'Mod_Circle_001'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Common/Mod_Circle_001.2"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "ObjectType": "ECC_WorldStatic",
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "StraightWall_Deprecated",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "3B67BE7C4526EE6D41CE0FA3E1CD6558",
+    "CookedFormatData": {
+      "PhysXPC": {
+        "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+        "ElementCount": 25,
+        "SizeOnDisk": 25,
+        "OffsetInFile": "0x33CC"
+      }
+    }
+  },
+  {
+    "Type": "NavCollision",
+    "Name": "NavCollision_2",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavCollision'",
+    "Outer": {
+      "ObjectName": "StaticMesh'Mod_Circle_001'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Common/Mod_Circle_001.2"
+    },
+    "CookedFormatData": {
+      "NavCollision_X": {
+        "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+        "ElementCount": 21,
+        "SizeOnDisk": 21,
+        "OffsetInFile": "0x342D"
+      }
+    }
+  },
+  {
+    "Type": "StaticMesh",
+    "Name": "Mod_Circle_001",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMesh'",
+    "Package": "Client/Content/Aki/Effect/Mesh/Common/Mod_Circle_001",
+    "Properties": {
+      "StaticMaterials": [
+        {
+          "MaterialInterface": {
+            "ObjectName": "Material'WorldGridMaterial'",
+            "ObjectPath": "Engine/Content/EngineMaterials/WorldGridMaterial.0"
+          },
+          "MaterialSlotName": "WorldGridMaterial",
+          "ImportedMaterialSlotName": "WorldGridMaterial",
+          "UVChannelData": {
+            "bInitialized": true,
+            "bOverrideDensities": false,
+            "LocalUVDensities": 183.48257,
+            "LocalUVDensities[1]": 186.52771,
+            "LocalUVDensities[2]": 0.0,
+            "LocalUVDensities[3]": 0.0
+          }
+        }
+      ],
+      "LightmapUVDensity": 186.52771,
+      "LightMapResolution": 64,
+      "ExtendedBounds": {
+        "Origin": {
+          "X": -7.6293945E-06,
+          "Y": 0.0,
+          "Z": 4.380248E-06
+        },
+        "BoxExtent": {
+          "X": 99.90666,
+          "Y": 99.70952,
+          "Z": 1.1251616E-05
+        },
+        "SphereRadius": 100.49577
+      },
+      "KuroRuntimeLODBias_PackedData2": 4194304
+    },
+    "BodySetup": {
+      "ObjectName": "BodySetup'Mod_Circle_001:BodySetup_0'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Common/Mod_Circle_001.0"
+    },
+    "NavCollision": {
+      "ObjectName": "NavCollision'Mod_Circle_001:NavCollision_2'",
+      "ObjectPath": "Client/Content/Aki/Effect/Mesh/Common/Mod_Circle_001.1"
+    },
+    "LightingGuid": "2B452CD7-48F615F8-6CB35B93-FF1DDC61",
+    "RenderData": {
+      "LODs": [
+        {
+          "Sections": [
+            {
+              "MaterialIndex": 0,
+              "FirstIndex": 0,
+              "NumTriangles": 200,
+              "MinVertexIndex": 0,
+              "MaxVertexIndex": 129,
+              "bEnableCollision": true,
+              "bCastShadow": true,
+              "bForceOpaque": false,
+              "bVisibleInRayTracing": true
+            }
+          ],
+          "MaxDeviation": 0.0,
+          "PositionVertexBuffer": {
+            "Stride": 12,
+            "NumVertices": 130
+          },
+          "VertexBuffer": {
+            "NumTexCoords": 1,
+            "NumVertices": 130,
+            "Strides": -1,
+            "UseHighPrecisionTangentBasis": false,
+            "UseFullPrecisionUVs": false
+          },
+          "ColorVertexBuffer": {
+            "Stride": 0,
+            "NumVertices": 0
+          }
+        }
+      ],
+      "Bounds": {
+        "Origin": {
+          "X": -7.6293945E-06,
+          "Y": 0.0,
+          "Z": 4.380248E-06
+        },
+        "BoxExtent": {
+          "X": 99.90666,
+          "Y": 99.70952,
+          "Z": 1.1251616E-05
+        },
+        "SphereRadius": 100.49577
+      },
+      "bLODsShareStaticLighting": true,
+      "ScreenSize": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+]
