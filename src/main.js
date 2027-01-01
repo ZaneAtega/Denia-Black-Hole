@@ -18,6 +18,8 @@ const tex=(file,linear)=>cache[file+linear]??=new THREE.TextureLoader().loadAsyn
 
 const config=await (await fetch('src/layers.json')).json();
 const vert=await text('src/shaders/layer.vert.glsl');
+// Calibrated by eye-level measurement against reference.png; not part of the Blender data. 1.0 = the material as authored.
+const BACKGROUND_GAIN=0.65;
 const ORDER={protal:0,base:0,bg:1,halo:2,disk:3,ring:4}, meshes=[], sparkleLook={};
 for(const [version,layers] of Object.entries(config)){
   for(const l of layers){
@@ -27,7 +29,7 @@ for(const [version,layers] of Object.entries(config)){
     geo.setAttribute('aUv1',geo.attributes.uv1||geo.attributes.uv2||geo.attributes.uv);
     const t=l.textures;
     const uniforms={uTime:{value:0},uRes:{value:res},uParticle:{value:0},uFull:{value:['protal','base','bg'].includes(l.name)?1:0},
-      uColor:{value:new THREE.Vector4(...l.color)},uDyn0:{value:new THREE.Vector4(...l.dyn0)},uDyn1:{value:new THREE.Vector4(...l.dyn1)},
+      uColor:{value:new THREE.Vector4(...l.color.map((c,i)=>l.name==='protal'&&i<3?c*BACKGROUND_GAIN:c))},uDyn0:{value:new THREE.Vector4(...l.dyn0)},uDyn1:{value:new THREE.Vector4(...l.dyn1)},
       uQuat:{value:new THREE.Vector4(...l.quat)},uScale:{value:new THREE.Vector3(...l.scale)}};
     for(const k of ['Base','Second','Mask','Dissolve','Noise']) uniforms['t'+k]={value:await tex(t[k],k==='Noise')};
     const mesh=new THREE.Mesh(geo,new THREE.ShaderMaterial({uniforms,vertexShader:vert,
@@ -77,3 +79,18 @@ const clock=new THREE.Clock();
 renderer.setAnimationLoop(()=>{const t=clock.getElapsedTime();
   for(const o of meshes) o.material.uniforms.uTime.value=t; used=0; for(const [version,update] of sparkles) update(t,version,sparklesOn&&(shown==='both'||shown===version));
   renderer.setRenderTarget(hdr); renderer.render(scene,camera); display(run,make,hdr,res.x,res.y);});
+
+// debug: press I to show only the background, press again to restore
+let isolate = false, sparklesBefore = true;
+addEventListener('keydown', e => {
+  if (e.key.toLowerCase() !== 'i') return;
+  isolate = !isolate;
+  if (isolate) {
+    sparklesBefore = sparklesOn;
+    sparklesOn = false;
+    for (const m of meshes) m.visible = m.userData.name === 'protal';
+  } else {
+    sparklesOn = sparklesBefore;
+    show();
+  }
+});
